@@ -1,0 +1,52 @@
+# Olá! Eu sou o Johnatan Souza 👋
+
+Estagiário de Tecnologia da Informação na **Secretaria Municipal de Educação de Nova Iguaçu (SEMED)** e estudante de **Análise e Desenvolvimento de Sistemas** na Estácio (1º período).
+
+Trabalho com suporte técnico, infraestrutura de redes e manutenção de hardware e impressoras — e estou construindo minha base em desenvolvimento com o ecossistema **.NET**.
+
+## 🚀 Projeto em destaque
+
+### [Controle de Inventário de TI](https://github.com/johnatancaldeira/controle-inventario-ti)
+
+Aplicação web em **ASP.NET Core MVC (.NET 8)** para controlar o inventário de equipamentos de TI de uma instituição: computadores, notebooks, impressoras e monitores, com setores, responsáveis e histórico de manutenções preventivas e corretivas.
+
+- Dashboard com contagens por status
+- Cadastro de equipamentos com busca e filtros
+- Histórico de manutenções por equipamento
+- **Tecnologias:** C#, ASP.NET Core MVC, Entity Framework Core, SQLite, Razor, Bootstrap, xUnit
+
+## 🛠️ Tecnologias
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=flat&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+- **Linguagens:** C#, HTML, CSS
+- **Frameworks e bibliotecas:** ASP.NET Core MVC, Entity Framework Core, Bootstrap
+- **Banco de dados:** SQLite
+- **Ferramentas:** Git, GitHub, Visual Studio
+- **Infraestrutura e suporte:** Redes de computadores, montagem e manutenção de hardware, configuração e suporte de impressoras, Help Desk
+
+## 🌱 Estou aprendendo agora
+
+- Desenvolvimento web e desktop com C# e ASP.NET
+- Programação Orientada a Objetos (POO)
+- Banco de dados e Entity Framework Core
+- Inglês avançado (Fisk — conclusão prevista para 2027)
+
+## 📫 Onde me encontrar
+
+- **LinkedIn:** [linkedin.com/in/johnatan-souza-690733200](https://www.linkedin.com/in/johnatan-souza-690733200)
+- **E-mail:** [johnatancaldeira@gmail.com](mailto:johnatancaldeira@gmail.com)
+- **Localização:** Nova Iguaçu, Rio de Janeiro — Brasil
+
+---
+
+### Hello! I'm Johnatan Souza 👋
+
+IT intern at the Municipal Education Department of Nova Iguaçu (SEMED), Brazil, and Systems Analysis and Development student at Estácio. I work with technical support, network infrastructure and hardware maintenance, and I'm building my skills in .NET development (C#, ASP.NET Core).

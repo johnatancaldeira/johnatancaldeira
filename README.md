@@ -4,7 +4,7 @@ Estagiário de Tecnologia da Informação na **Secretaria Municipal de Educaçã
 
 Trabalho com suporte técnico, infraestrutura de redes e manutenção de hardware e impressoras — e estou construindo minha base em desenvolvimento com o ecossistema **.NET**.
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
 ### [Controle de Inventário de TI](https://github.com/johnatancaldeira/controle-inventario-ti)
 
@@ -13,6 +13,15 @@ Aplicação web em **ASP.NET Core MVC (.NET 8)** para controlar o inventário de
 - Dashboard com contagens por status
 - Cadastro de equipamentos com busca e filtros
 - Histórico de manutenções por equipamento
+- **Tecnologias:** C#, ASP.NET Core MVC, Entity Framework Core, SQLite, Razor, Bootstrap, xUnit
+
+### [Sistema de Chamados de TI](https://github.com/johnatancaldeira/sistema-chamados-ti)
+
+Aplicação web em **ASP.NET Core MVC (.NET 8)** para abertura e acompanhamento de chamados de suporte técnico, com solicitantes, técnicos, setores e histórico de comentários por chamado.
+
+- Dashboard com contagens por status e prioridade
+- Cadastro de chamados com busca e filtros por status, prioridade e categoria
+- Histórico de comentários por chamado
 - **Tecnologias:** C#, ASP.NET Core MVC, Entity Framework Core, SQLite, Razor, Bootstrap, xUnit
 
 ## 🛠️ Tecnologias

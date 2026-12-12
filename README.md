@@ -24,6 +24,15 @@ Aplicação web em **ASP.NET Core MVC (.NET 8)** para abertura e acompanhamento 
 - Histórico de comentários por chamado
 - **Tecnologias:** C#, ASP.NET Core MVC, Entity Framework Core, SQLite, Razor, Bootstrap, xUnit
 
+### [Cartão Fidelidade](https://github.com/johnatancaldeira/cartao-fidelidade)
+
+Sistema de fidelidade criado para uma loja de brigadeiros de verdade: o cliente consulta os pontos pelo telefone ou número do cartão e vê quanto falta para o próximo prêmio, e a loja gerencia tudo por uma área administrativa.
+
+- Consulta de pontos e progresso até o próximo prêmio
+- Cadastro de clientes, lançamento e retirada de pontos
+- Registro de troca de prêmios, com histórico
+- **Tecnologias:** Google Apps Script, JavaScript, HTML, CSS, Google Sheets como banco de dados
+
 ## 🛠️ Tecnologias
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
@@ -37,7 +46,7 @@ Aplicação web em **ASP.NET Core MVC (.NET 8)** para abertura e acompanhamento 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-- **Linguagens:** C#, Java, PHP, HTML, CSS
+- **Linguagens:** C#, JavaScript, Java, PHP, HTML, CSS
 - **Frameworks e bibliotecas:** ASP.NET Core MVC, Entity Framework Core, Bootstrap
 - **Banco de dados:** SQLite
 - **Ferramentas:** Git, GitHub, Visual Studio

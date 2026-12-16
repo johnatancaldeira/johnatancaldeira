@@ -1,8 +1,8 @@
 # Olá! Eu sou o Johnatan Souza 👋
 
-Estagiário de Tecnologia da Informação na **Secretaria Municipal de Educação de Nova Iguaçu (SEMED)** e estudante de **Análise e Desenvolvimento de Sistemas** na Estácio (1º período).
+Desenvolvedor **C#** em formação e Estagiário de TI na **Prefeitura de Nova Iguaçu - SEMED** (Secretaria Municipal de Educação). Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na Estácio (1º período).
 
-Trabalho com suporte técnico, infraestrutura de redes e manutenção de hardware e impressoras — e estou construindo minha base em desenvolvimento com o ecossistema **.NET**. Na faculdade, também estou estudando **Java** e **PHP**.
+Meu foco principal é **C#**, **ASP.NET Core** e **SQL**. Também trabalho com suporte técnico, infraestrutura de redes e manutenção de hardware e impressoras. Na faculdade, também estou estudando **Java** e **PHP**.
 
 ## 🚀 Projetos em destaque
 
@@ -48,7 +48,7 @@ Sistema de fidelidade criado para uma loja de brigadeiros de verdade: o cliente 
 
 - **Linguagens:** C#, JavaScript, Java, PHP, HTML, CSS
 - **Frameworks e bibliotecas:** ASP.NET Core MVC, Entity Framework Core, Bootstrap
-- **Banco de dados:** SQLite
+- **Banco de dados:** SQL, SQLite
 - **Ferramentas:** Git, GitHub, Visual Studio
 - **Infraestrutura e suporte:** Redes de computadores, montagem e manutenção de hardware, configuração e suporte de impressoras, Help Desk
 
@@ -62,12 +62,12 @@ Sistema de fidelidade criado para uma loja de brigadeiros de verdade: o cliente 
 
 ## 📫 Onde me encontrar
 
-- **LinkedIn:** [linkedin.com/in/johnatan-souza-690733200](https://www.linkedin.com/in/johnatan-souza-690733200)
+- **LinkedIn:** [linkedin.com/in/johnatancaldeira](https://www.linkedin.com/in/johnatancaldeira)
 - **E-mail:** [johnatancaldeira@gmail.com](mailto:johnatancaldeira@gmail.com)
-- **Localização:** Nova Iguaçu, Rio de Janeiro — Brasil
+- **Localização:** Nova Iguaçu, RJ — Brasil
 
 ---
 
 ### Hello! I'm Johnatan Souza 👋
 
-IT intern at the Municipal Education Department of Nova Iguaçu (SEMED), Brazil, and Systems Analysis and Development student at Estácio. I work with technical support, network infrastructure and hardware maintenance, and I'm building my skills in .NET development (C#, ASP.NET Core). At college, I'm also studying Java and PHP.
+C# developer in training and IT intern at the Prefeitura de Nova Iguaçu - SEMED (Municipal Education Department), Brazil, and Systems Analysis and Development (ADS) student at Estácio. My main focus is C#, ASP.NET Core and SQL; I also work with technical support, network infrastructure and hardware maintenance. At college, I'm also studying Java and PHP.
